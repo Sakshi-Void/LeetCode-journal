@@ -62,3 +62,4 @@
 - **Maximum Number of Items From Sale I** — solved on 2026-11-27 13:08
 - **Maximum Number of Items From Sale II** — solved on 2026-11-28 17:33
 - **Process Restricted Friend Requests** — solved on 2026-11-29 15:14
+- **Apply Discount Every n Orders** — solved on 2026-11-30 09:46
