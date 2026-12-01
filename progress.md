@@ -63,3 +63,4 @@
 - **Maximum Number of Items From Sale II** — solved on 2026-11-28 17:33
 - **Process Restricted Friend Requests** — solved on 2026-11-29 15:14
 - **Apply Discount Every n Orders** — solved on 2026-11-30 09:46
+- **Ugly Number III** — solved on 2026-12-01 09:13
