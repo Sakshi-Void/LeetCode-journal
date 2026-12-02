@@ -53,6 +53,7 @@
   "remove-outermost-parentheses",
   "score-of-parentheses",
   "shortest-path-with-at-most-k-consecutive-identical-characters",
+  "smallest-string-with-swaps",
   "smallest-unique-subarray",
   "stone-removal-game",
   "subarrays-distinct-element-sum-of-squares-i",

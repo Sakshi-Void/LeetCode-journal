@@ -64,3 +64,4 @@
 - **Process Restricted Friend Requests** — solved on 2026-11-29 15:14
 - **Apply Discount Every n Orders** — solved on 2026-11-30 09:46
 - **Ugly Number III** — solved on 2026-12-01 09:13
+- **Smallest String With Swaps** — solved on 2026-12-02 17:41
