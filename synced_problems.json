@@ -15,6 +15,7 @@
   "find-subtree-sizes-after-changes",
   "find-target-indices-after-sorting-array",
   "find-the-distance-value-between-two-arrays",
+  "first-matching-character-from-both-ends",
   "generate-parentheses",
   "longest-strictly-increasing-or-strictly-decreasing-subarray",
   "longest-substring-without-repeating-characters",

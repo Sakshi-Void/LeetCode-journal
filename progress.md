@@ -66,3 +66,4 @@
 - **Ugly Number III** — solved on 2026-12-01 09:13
 - **Smallest String With Swaps** — solved on 2026-12-02 17:41
 - **Sort Items by Groups Respecting Dependencies** — solved on 2026-12-03 12:42
+- **First Matching Character From Both Ends** — solved on 2026-12-04 12:42
