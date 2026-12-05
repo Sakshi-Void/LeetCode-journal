@@ -52,6 +52,7 @@
   "product-of-the-last-k-numbers",
   "remove-invalid-parentheses",
   "remove-outermost-parentheses",
+  "resulting-string-after-adjacent-removals",
   "score-of-parentheses",
   "shortest-path-with-at-most-k-consecutive-identical-characters",
   "smallest-string-with-swaps",
