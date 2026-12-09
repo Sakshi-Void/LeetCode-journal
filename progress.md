@@ -71,3 +71,4 @@
 - **Valid Arrangement of Pairs** — solved on 2026-12-06 17:39
 - **Minimum Number of Food Buckets to Feed the Hamsters** — solved on 2026-12-07 08:23
 - **Minimum Average Difference** — solved on 2026-12-08 12:13
+- **Match Substring After Replacement** — solved on 2026-12-09 12:08
