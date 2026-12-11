@@ -73,3 +73,4 @@
 - **Minimum Average Difference** — solved on 2026-12-08 12:13
 - **Match Substring After Replacement** — solved on 2026-12-09 12:08
 - **Replace Elements in an Array** — solved on 2026-12-10 09:45
+- **Subsequence After One Replacement** — solved on 2026-12-11 08:15
