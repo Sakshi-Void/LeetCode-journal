@@ -75,3 +75,4 @@
 - **Replace Elements in an Array** — solved on 2026-12-10 09:45
 - **Subsequence After One Replacement** — solved on 2026-12-11 08:15
 - **Maximum Product of Three Elements After One Replacement** — solved on 2026-12-12 13:15
+- **Replace All Digits with Characters** — solved on 2026-12-13 11:05
