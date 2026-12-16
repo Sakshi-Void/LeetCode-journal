@@ -78,3 +78,4 @@
 - **Replace All Digits with Characters** — solved on 2026-12-13 11:05
 - **Count Fertile Pyramids in a Land** — solved on 2026-12-14 07:43
 - **Find All Groups of Farmland** — solved on 2026-12-15 07:36
+- **Longest Non-Decreasing Subarray After Replacing at Most One Element** — solved on 2026-12-16 12:44
