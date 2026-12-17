@@ -79,3 +79,4 @@
 - **Count Fertile Pyramids in a Land** — solved on 2026-12-14 07:43
 - **Find All Groups of Farmland** — solved on 2026-12-15 07:36
 - **Longest Non-Decreasing Subarray After Replacing at Most One Element** — solved on 2026-12-16 12:44
+- **Longest Arithmetic Sequence After Changing At Most One Element** — solved on 2026-12-17 12:51
