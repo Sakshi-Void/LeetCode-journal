@@ -82,3 +82,4 @@
 - **Longest Arithmetic Sequence After Changing At Most One Element** — solved on 2026-12-17 12:51
 - **Minimum Cost to Divide Array Into Subarrays** — solved on 2026-12-18 09:09
 - **Check If String Is a Prefix of Array** — solved on 2026-12-19 14:16
+- **Sum of Subarray Ranges** — solved on 2026-12-20 16:47
