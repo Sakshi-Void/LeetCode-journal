@@ -83,3 +83,4 @@
 - **Minimum Cost to Divide Array Into Subarrays** — solved on 2026-12-18 09:09
 - **Check If String Is a Prefix of Array** — solved on 2026-12-19 14:16
 - **Sum of Subarray Ranges** — solved on 2026-12-20 16:47
+- **Check if an Original String Exists Given Two Encoded Strings** — solved on 2026-12-21 14:46
