@@ -86,3 +86,4 @@
 - **Check if an Original String Exists Given Two Encoded Strings** — solved on 2026-12-21 14:46
 - **Minimum Deletions for At Most K Distinct Characters** — solved on 2026-12-23 06:45
 - **Total Appeal of A String** — solved on 2026-12-23 06:47
+- **Container With Most Water** — solved on 2026-12-23 06:50
