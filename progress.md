@@ -84,3 +84,4 @@
 - **Check If String Is a Prefix of Array** — solved on 2026-12-19 14:16
 - **Sum of Subarray Ranges** — solved on 2026-12-20 16:47
 - **Check if an Original String Exists Given Two Encoded Strings** — solved on 2026-12-21 14:46
+- **Minimum Deletions for At Most K Distinct Characters** — solved on 2026-12-23 06:45
