@@ -90,3 +90,4 @@
 - **Minimum Deletions for At Most K Distinct Characters** — solved on 2026-12-23 07:02
 - **Bulb Switcher** — solved on 2026-12-24 12:13
 - **Bulb Switcher II** — solved on 2026-12-25 15:18
+- **Toggle Light Bulbs** — solved on 2026-12-26 11:03
