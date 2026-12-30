@@ -94,3 +94,4 @@
 - **Traffic Signal Color** — solved on 2026-12-27 17:57
 - **Minimum Lights to Illuminate a Road** — solved on 2026-12-28 07:27
 - **Maximum Profit from Valid Topological Order in DAG** — solved on 2026-12-29 08:46
+- **Kth Distinct String in an Array** — solved on 2026-12-30 10:13
