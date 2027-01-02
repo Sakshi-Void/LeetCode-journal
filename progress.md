@@ -97,3 +97,4 @@
 - **Kth Distinct String in an Array** — solved on 2026-12-30 10:13
 - **Find Center of Star Graph** — solved on 2026-12-31 15:45
 - **First Bad Version** — solved on 2027-01-01 10:31
+- **Second Largest Digit in a String** — solved on 2027-01-02 12:24
